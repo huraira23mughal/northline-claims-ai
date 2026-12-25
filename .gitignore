@@ -1,0 +1,31 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Private data and generated outputs
+data/
+output/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+docs/Northline_Claims_AI_Project_Report.pdf
